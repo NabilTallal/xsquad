@@ -10,7 +10,6 @@ import Location from "@/components/Location";
 import FilmStrip from "@/components/Filmstrip";
 import FloatingSocial from "@/components/FloatingSocial";
 import StatsMarquee from "@/components/StatsMarquee";
-import AsSeenInStrip from "@/components/BrandStrip";
 
 export default function Home() {
     return (

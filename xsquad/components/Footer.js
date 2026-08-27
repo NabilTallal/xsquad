@@ -94,7 +94,7 @@ export default function Footer() {
                         <span className="text-white/20">|</span>
                         <span className="text-white/50 tracking-[0.1em]">
             developed by <a
-                            href="https://instagram.com/mohamedtallal"
+                            href="https://instagram.com/T4llal"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-white hover:text-white transition-colors"

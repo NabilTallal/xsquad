@@ -1,7 +1,7 @@
 // components/Layout.js
 import Head from 'next/head';
 
-export default function Layout({ children, title = 'X SQUAD — Visual Storytelling' }) {
+export default function Layout({ children, title = 'xSQUAD studio' }) {
     return (
         <>
             <Head>
