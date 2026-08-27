@@ -51,7 +51,7 @@ export default function Team() {
             {/* ========== BACKGROUND ========== */}
             <div className="absolute inset-0 z-0">
                 <Image
-                    src="/Images/logo.jpg"
+                    src="https://res.cloudinary.com/fvcf72w8/image/upload/v1787859947/logo.jpg"
                     alt="Team background"
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

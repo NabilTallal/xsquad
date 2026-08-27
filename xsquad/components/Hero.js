@@ -27,14 +27,13 @@ export default function Hero() {
             {/* Blurred Video Background */}
             <div className="absolute inset-0 z-0">
                 <video
-                    src="/Reels/background.mp4"
+                    src="https://res.cloudinary.com/fvcf72w8/video/upload/v1787859825/background.mp4"
                     className="
-                w-full h-full
-                object-cover
-                blur-sm
-                scale-[4] sm:scale-[1.2] md:scale-[1.1] lg:scale-100
-                object-center
-            "
+                    w-full h-full
+                    object-cover
+                    blur-sm
+                    scale-[4] sm:scale-[1.2] md:scale-[1.1] lg:scale-100
+                    object-center"
                     autoPlay
                     loop
                     muted
@@ -107,7 +106,7 @@ export default function Hero() {
                                     >
                                         <div className="w-full h-full bg-black">
                                             <video
-                                                src="/Reels/hero.mp4"
+                                                src="https://res.cloudinary.com/fvcf72w8/video/upload/v1787859840/hero.mp4"
                                                 className="w-full h-full object-cover"
                                                 autoPlay
                                                 loop

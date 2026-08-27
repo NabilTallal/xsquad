@@ -9,28 +9,28 @@ const reels = [
     {
         id: 1,
         title: '@AquaFun',
-        video: '/Reels/reel4.mp4',
+        video: 'https://res.cloudinary.com/fvcf72w8/video/upload/v1787859709/reel4.mp4',
         views: '493.4K',
         duration: '0:45'
     },
     {
         id: 2,
         title: 'Forever Begins',
-        video: '/Reels/reel2.mp4',
+        video: 'https://res.cloudinary.com/fvcf72w8/video/upload/v1787859698/reel2.mp4',
         views: '30.2K',
         duration: '0:21'
     },
     {
         id: 3,
         title: '@QuadForMarina',
-        video: '/Reels/reel3.mp4',
+        video: 'https://res.cloudinary.com/fvcf72w8/video/upload/v1787859705/reel3.mp4',
         views: '45.5K',
         duration: '0:45'
     },
     {
         id: 4,
         title: '@MoRiderX',
-        video: '/Reels/reel1.mp4',
+        video: 'https://res.cloudinary.com/fvcf72w8/video/upload/v1787859553/reel1.mp4',
         views: '51.2K',
         duration: '0:35'
     },
